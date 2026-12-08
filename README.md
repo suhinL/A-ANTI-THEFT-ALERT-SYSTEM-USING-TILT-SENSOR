@@ -1,4 +1,4 @@
-# Ex-11-A-ANTI-THEFT-ALERT-SYSTEM-USING-TILT-SENSOR
+# Ex-8-A-ANTI-THEFT-ALERT-SYSTEM-USING-TILT-SENSOR
 
 ## Theory :
 The Arduino Uno is powered by the ATmega328P, an 8-bit microcontroller that runs at 16 MHz. It has 32 KB of flash memory, 2 KB of SRAM, and 1 KB of EEPROM. The board has 14 digital I/O pins (of which 6 can be used as PWM outputs) and 6 analog input pins. These pins allow the board to interface with various sensors, actuators, and other devices.The Arduino Uno can be powered via a USB connection or an external power supply. The board has a built-in voltage regulator to manage power from 7 to 12 volts.
@@ -52,9 +52,30 @@ The board is programmable using the Arduino IDE (Integrated Development Environm
 •	Save the Circuit: Click "Save" to keep your circuit design and code for future use.
 
 ## PROGRAM
+int ledPin=13;<br>
+int inPin=7;<br>
+void setup()<br>
+{<br>
+ Serial.begin(9600);<br>
+  pinMode(ledPin,OUTPUT);<br>
+  pinMode(inPin,INPUT);<br>
+}<br>
+void loop()<br>
+{<br>
+  int val=digitalRead(inPin);<br>
+  if(val==0)<br>
+  {<br>
+    digitalWrite(ledPin,HIGH);<br>
+  }<br>
+  else<br>
+  {<br>
+    digitalWrite(ledPin,LOW);<br>
+  }<br>
+}<br>
+
 ## OUTPUT
+<img width="482" height="272" alt="image" src="https://github.com/user-attachments/assets/f187f68d-91d6-418c-aaf2-8baa02aba34d" />
 
 
 ## Result: 
 Thus measure the Tilt Sensor using SW200D with Arduino UNO Board/ESP-32 using Tinker CAD has been Verified Successfully.
-
